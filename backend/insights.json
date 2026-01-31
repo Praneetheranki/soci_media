@@ -1,0 +1,21 @@
+[
+  {
+    "title": "Customer service crisis detected",
+    "negativePosts": 395307,
+    "keywords": [
+      "#fail",
+      "#fb",
+      "#1"
+    ],
+    "risk": "HIGH"
+  },
+  {
+    "title": "#fb trending",
+    "mentions": 589,
+    "sentiment": "0% positive"
+  },
+  {
+    "title": "Topic shift example",
+    "details": "Derived topics using hashtags and sentiment trends"
+  }
+]

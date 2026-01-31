@@ -1,0 +1,50 @@
+{
+  "analyzedPosts": 500000,
+  "sentiment": {
+    "positive": 0,
+    "neutral": 104693,
+    "negative": 395307
+  },
+  "topHashtags": [
+    [
+      "#fb",
+      589
+    ],
+    [
+      "#fail",
+      166
+    ],
+    [
+      "#asot400",
+      113
+    ],
+    [
+      "#1",
+      111
+    ],
+    [
+      "#squarespace",
+      108
+    ],
+    [
+      "#2",
+      102
+    ],
+    [
+      "#iremember",
+      90
+    ],
+    [
+      "#followfriday",
+      82
+    ],
+    [
+      "#e3",
+      79
+    ],
+    [
+      "#bgt",
+      73
+    ]
+  ]
+}
